@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Dashboard</title>
+    <meta name="description" content="Student Course Registration">
+    <meta name="keywords" content="AIUB, Course Registration">
+    <meta name="author" content="Your Name">
+
+    <style>
+        body{
+            font-family: Arial;
+            background: #f2f2f2;
+            margin: 20px;
+        }
+
+        header{
+            background: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav{
+            background: #333;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover{
+            color: yellow;
+        }
+
+        section, aside{
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        img{
+            border: 2px solid black;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td{
+            border: 1px solid black;
+        }
+
+        th, td{
+            padding: 10px;
+            text-align: center;
+        }
+
+        tr:nth-child(even){
+            background: #eeeeee;
+        }
+
+        tr:hover{
+            background: #d7f0ff;
+        }
+
+        input, select{
+            padding: 8px;
+            margin: 5px;
+        }
+
+        input:focus{
+            background: #ffffcc;
+        }
+
+        input[type=submit], input[type=reset]{
+            background: green;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        input[type=submit]:hover, input[type=reset]:hover{
+            background: red;
+        }
+
+        footer{
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        @media(max-width:768px){
+            nav a{
+                display: block;
+                margin: 10px;
+            }
+
+            table{
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>AIUB</h1>
+    <h2>Department of Computer Science</h2>
+    <h3>Student Course Registration Dashboard</h3>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Courses</a>
+    <a href="#">Registration</a>
+    <a href="#">Payment</a>
+    <a href="#">Profile</a>
+    <a href="#">Logout</a>
+</nav>
+
+<main>
+
+<section>
+    <h2>Student Profile</h2>
+    <img src="https://via.placeholder.com/120" alt="Student Photo">
+    <p><b>Name:</b> John Doe</p>
+    <p><b>ID:</b> 22-12345-1</p>
+    <p><b>Department:</b> CSE</p>
+    <p><b>Semester:</b> 6</p>
+    <p><b>CGPA:</b> 3.80</p>
+    <p><b>Email:</b> john@gmail.com</p>
+</section>
+
+<section>
+    <h2>Registration Form</h2>
+
+    <form>
+        <fieldset>
+            <legend>Student Information</legend>
+
+            <label>Full Name:</label><br>
+            <input type="text" required><br><br>
+
+            <label>Student ID:</label><br>
+            <input type="text" pattern="[0-9]{2}-[0-9]{5}-[0-9]" placeholder="22-12345-1" required><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" required><br><br>
+
+            <label>Phone Number:</label><br>
+            <input type="tel"><br><br>
+
+            <label>Department:</label><br>
+            <select>
+                <option>CSE</option>
+                <option>CS</option>
+                <option>EEE</option>
+                <option>BBA</option>
+                <option>English</option>
+                <option>Architecture</option>
+            </select><br><br>
+
+            <label>Semester:</label><br>
+            <input type="number" min="1" max="12"><br><br>
+
+            <label>Preferred Campus:</label><br>
+            <select>
+                <option>Main Campus</option>
+                <option>Permanent Campus</option>
+            </select><br><br>
+
+            <label>Preferred Class Time:</label><br>
+            <input type="checkbox"> Morning
+            <input type="checkbox"> Afternoon
+            <input type="checkbox"> Evening
+            <br><br>
+
+            <label>Scholarship Status:</label><br>
+            <input type="radio" name="scholarship"> Yes
+            <input type="radio" name="scholarship"> No
+            <br><br>
+
+            <label>Upload Transcript:</label><br>
+            <input type="file"><br><br>
+        </fieldset>
+    </form>
+</section>
+
+<section>
+    <h2>Course Selection</h2>
+
+    <table>
+        <tr>
+            <th>Course Code</th>
+            <th>Course Name</th>
+            <th>Credit</th>
+            <th>Prerequisite</th>
+            <th>Section</th>
+            <th>Faculty</th>
+            <th>Select</th>
+        </tr>
+
+        <tr>
+            <td>CSE110</td>
+            <td>Programming</td>
+            <td>3</td>
+            <td>None</td>
+            <td>A</td>
+            <td>Rahim</td>
+            <td><input type="checkbox"></td>
+        </tr>
+
+        <tr>
+            <td>CSE115</td>
+            <td>Java</td>
+            <td>3</td>
+            <td>CSE110</td>
+            <td>B</td>
+            <td>Karim</td>
+            <td><input type="checkbox"></td>
+        </tr>
+
+        <tr>
+            <td>CSE210</td>
+            <td>Data Structure</td>
+            <td>3</td>
+            <td>CSE115</td>
+            <td>A</td>
+            <td>Hasan</td>
+            <td><input type="checkbox"></td>
+        </tr>
+
+        <tr>
+            <td>CSE220</td>
+            <td>Database</td>
+            <td>3</td>
+            <td>CSE115</td>
+            <td>C</td>
+            <td>Rony</td>
+            <td><input type="checkbox"></td>
+        </tr>
+
+        <tr>
+            <td>CSE310</td>
+            <td>Operating System</td>
+            <td>3</td>
+            <td>CSE210</td>
+            <td>A</td>
+            <td>Nayeem</td>
+            <td><input type="checkbox"></td>
+        </tr>
+
+        <tr>
+            <td>CSE320</td>
+            <td>Artificial Intelligence</td>
+            <td>3</td>
+            <td>CSE220</td>
+            <td>B</td>
+            <td>Fahim</td>
+            <td><input type="checkbox"></td>
+        </tr>
+
+        <tr>
+            <td>CSE330</td>
+            <td>Computer Network</td>
+            <td>3</td>
+            <td>CSE210</td>
+            <td>C</td>
+            <td>Shanto</td>
+            <td><input type="checkbox"></td>
+        </tr>
+
+        <tr>
+            <td>CSE410</td>
+            <td>Final Project</td>
+            <td>3</td>
+            <td>All</td>
+            <td>A</td>
+            <td>Ahmed</td>
+            <td><input type="checkbox"></td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Weekly Class Schedule</h2>
+
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Morning</th>
+            <th>Afternoon</th>
+            <th>Evening</th>
+        </tr>
+
+        <tr>
+            <td>Sunday</td>
+            <td>CSE110</td>
+            <td>Database</td>
+            <td>Free</td>
+        </tr>
+
+        <tr>
+            <td>Monday</td>
+            <td>Java</td>
+            <td>AI</td>
+            <td>Free</td>
+        </tr>
+
+        <tr>
+            <td>Tuesday</td>
+            <td>Data Structure</td>
+            <td>OS</td>
+            <td>Free</td>
+        </tr>
+
+        <tr>
+            <td>Wednesday</td>
+            <td>Network</td>
+            <td>Project</td>
+            <td>Free</td>
+        </tr>
+
+        <tr>
+            <td>Thursday</td>
+            <td>Programming</td>
+            <td>AI</td>
+            <td>Free</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Payment Information</h2>
+
+    <label>Payment Method:</label><br>
+    <select>
+        <option>Bkash</option>
+        <option>Nagad</option>
+        <option>Bank</option>
+        <option>Card</option>
+    </select><br><br>
+
+    <label>Transaction ID:</label><br>
+    <input type="text"><br><br>
+
+    <label>Amount:</label><br>
+    <input type="number"><br><br>
+
+    <label>Payment Date:</label><br>
+    <input type="date"><br><br>
+
+    <label>Payment Screenshot:</label><br>
+    <input type="file">
+</section>
+
+<aside>
+    <h2>Notice Board</h2>
+    <ul>
+        <li>Registration Deadline: 20 July 2026</li>
+        <li>Minimum Credit Requirement: 12 Credits</li>
+        <li>Maximum Credit Requirement: 21 Credits</li>
+        <li>Prerequisite courses must be completed</li>
+        <li>Helpdesk Contact: 01700000000</li>
+    </ul>
+</aside>
+
+<section>
+    <h2>Registration Summary</h2>
+    <article>
+        <p><b>Total Selected Courses:</b> 6</p>
+        <p><b>Total Credits:</b> 18</p>
+        <p><b>Estimated Tuition Fee:</b> 90000 BDT</p>
+        <p><b>Lab Fee:</b> 5000 BDT</p>
+        <p><b>Total Payable Amount:</b> 95000 BDT</p>
+    </article>
+</section>
+
+<section>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+</section>
+
+</main>
+
+<footer>
+    <p>AIUB, Kuratoli, Dhaka</p>
+    <p>Email: info@aiub.edu</p>
+    <p>Phone: 01700000000</p>
+    <p>Facebook | LinkedIn | YouTube</p>
+</footer>
+
+</body>
+</html>
